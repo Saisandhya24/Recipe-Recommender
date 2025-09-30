@@ -1,0 +1,22 @@
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Logs
+*.log
+
+# IDE/workspace
+.vscode/
+eclipse/
+*.iml
+
+# OS files
+desktop.ini
+Thumbs.db
+.DS_Store
